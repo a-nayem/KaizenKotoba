@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#F2161B22</color>
+    <color name="widget_word">#FFFFFFFF</color>
+    <color name="widget_reading">#FFFF8A80</color>
+    <color name="widget_romaji">#FF9FB3C8</color>
+    <color name="widget_meaning">#FFE6EDF5</color>
+    <color name="widget_hint">#FF627D98</color>
+</resources>

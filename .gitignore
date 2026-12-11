@@ -1,0 +1,9 @@
+*.apk
+*.iml
+*.jks
+*.keystore
+.gradle/
+.idea/
+build/
+captures/
+local.properties

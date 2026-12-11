@@ -1,0 +1,458 @@
+# word|kana|romaji|meaning|level  (kana-only words repeat the word in the kana column)
+水|みず|mizu|water|N5
+火|ひ|hi|fire|N5
+山|やま|yama|mountain|N5
+川|かわ|kawa|river|N5
+空|そら|sora|sky|N5
+海|うみ|umi|sea|N5
+花|はな|hana|flower|N5
+木|き|ki|tree|N5
+犬|いぬ|inu|dog|N5
+猫|ねこ|neko|cat|N5
+魚|さかな|sakana|fish|N5
+鳥|とり|tori|bird|N5
+本|ほん|hon|book|N5
+車|くるま|kuruma|car|N5
+電車|でんしゃ|densha|train|N5
+駅|えき|eki|station|N5
+学校|がっこう|gakkou|school|N5
+先生|せんせい|sensei|teacher|N5
+学生|がくせい|gakusei|student|N5
+友達|ともだち|tomodachi|friend|N5
+家族|かぞく|kazoku|family|N4
+仕事|しごと|shigoto|work, job|N5
+会社|かいしゃ|kaisha|company|N5
+お金|おかね|okane|money|N5
+時間|じかん|jikan|time|N5
+今日|きょう|kyou|today|N5
+明日|あした|ashita|tomorrow|N5
+昨日|きのう|kinou|yesterday|N5
+毎日|まいにち|mainichi|every day|N5
+朝|あさ|asa|morning|N5
+夜|よる|yoru|night|N5
+天気|てんき|tenki|weather|N5
+雨|あめ|ame|rain|N5
+雪|ゆき|yuki|snow|N5
+風|かぜ|kaze|wind|N4
+食べる|たべる|taberu|to eat|N5
+飲む|のむ|nomu|to drink|N5
+見る|みる|miru|to see, to watch|N5
+聞く|きく|kiku|to listen, to ask|N5
+読む|よむ|yomu|to read|N5
+書く|かく|kaku|to write|N5
+話す|はなす|hanasu|to speak|N5
+行く|いく|iku|to go|N5
+来る|くる|kuru|to come|N5
+帰る|かえる|kaeru|to return home|N5
+買う|かう|kau|to buy|N5
+待つ|まつ|matsu|to wait|N5
+走る|はしる|hashiru|to run|N4
+歩く|あるく|aruku|to walk|N4
+働く|はたらく|hataraku|to work|N4
+使う|つかう|tsukau|to use|N4
+作る|つくる|tsukuru|to make|N4
+知る|しる|shiru|to know|N4
+思う|おもう|omou|to think|N4
+考える|かんがえる|kangaeru|to think about, to consider|N4
+教える|おしえる|oshieru|to teach, to tell|N5
+覚える|おぼえる|oboeru|to remember, to memorize|N4
+忘れる|わすれる|wasureru|to forget|N4
+始める|はじめる|hajimeru|to begin|N4
+終わる|おわる|owaru|to end|N4
+大きい|おおきい|ookii|big|N5
+小さい|ちいさい|chiisai|small|N5
+新しい|あたらしい|atarashii|new|N5
+古い|ふるい|furui|old (things)|N5
+高い|たかい|takai|tall, expensive|N5
+安い|やすい|yasui|cheap|N5
+長い|ながい|nagai|long|N5
+早い|はやい|hayai|early, fast|N5
+遅い|おそい|osoi|slow, late|N4
+強い|つよい|tsuyoi|strong|N4
+弱い|よわい|yowai|weak|N4
+楽しい|たのしい|tanoshii|fun, enjoyable|N5
+難しい|むずかしい|muzukashii|difficult|N5
+美味しい|おいしい|oishii|delicious|N5
+忙しい|いそがしい|isogashii|busy|N5
+嬉しい|うれしい|ureshii|happy, glad|N4
+悲しい|かなしい|kanashii|sad|N4
+怖い|こわい|kowai|scary|N4
+暑い|あつい|atsui|hot (weather)|N5
+寒い|さむい|samui|cold (weather)|N5
+綺麗|きれい|kirei|pretty, clean|N5
+静か|しずか|shizuka|quiet|N5
+元気|げんき|genki|healthy, energetic|N5
+有名|ゆうめい|yuumei|famous|N5
+大切|たいせつ|taisetsu|important, precious|N4
+簡単|かんたん|kantan|easy, simple|N4
+特別|とくべつ|tokubetsu|special|N4
+本当|ほんとう|hontou|truth, really|N4
+自由|じゆう|jiyuu|freedom|N4
+夢|ゆめ|yume|dream|N4
+心|こころ|kokoro|heart, mind|N3
+力|ちから|chikara|power, strength|N4
+愛|あい|ai|love|N3
+命|いのち|inochi|life|N3
+未来|みらい|mirai|future|N3
+過去|かこ|kako|past|N3
+世界|せかい|sekai|world|N4
+国|くに|kuni|country|N4
+町|まち|machi|town|N4
+道|みち|michi|road, path|N4
+店|みせ|mise|shop|N5
+病院|びょういん|byouin|hospital|N5
+図書館|としょかん|toshokan|library|N4
+空港|くうこう|kuukou|airport|N4
+旅行|りょこう|ryokou|travel|N4
+写真|しゃしん|shashin|photograph|N4
+音楽|おんがく|ongaku|music|N4
+映画|えいが|eiga|movie|N5
+料理|りょうり|ryouri|cooking, cuisine|N4
+野菜|やさい|yasai|vegetables|N4
+果物|くだもの|kudamono|fruit|N4
+牛乳|ぎゅうにゅう|gyuunyuu|milk|N5
+卵|たまご|tamago|egg|N5
+お茶|おちゃ|ocha|tea|N5
+約束|やくそく|yakusoku|promise, appointment|N4
+準備|じゅんび|junbi|preparation|N4
+お願い|おねがい|onegai|request, please|N4
+頑張る|がんばる|ganbaru|to do one's best, to persevere|N4
+経験|けいけん|keiken|experience|N3
+習慣|しゅうかん|shuukan|habit, custom|N3
+努力|どりょく|doryoku|effort|N3
+成功|せいこう|seikou|success|N3
+失敗|しっぱい|shippai|failure, mistake|N3
+集中|しゅうちゅう|shuuchuu|concentration, focus|N3
+目標|もくひょう|mokuhyou|goal, target|N3
+効率|こうりつ|kouritsu|efficiency|N2
+改善|かいぜん|kaizen|improvement, continuous improvement|N2
+ありがとう|ありがとう|arigatou|thank you|N5
+おはよう|おはよう|ohayou|good morning|N5
+こんにちは|こんにちは|konnichiwa|hello, good afternoon|N5
+すみません|すみません|sumimasen|excuse me, sorry|N5
+一期一会|いちごいちえ|ichigo ichie|once-in-a-lifetime encounter|Idiom
+木漏れ日|こもれび|komorebi|sunlight filtering through trees|Nature
+積読|つんどく|tsundoku|buying books and letting them pile up unread|Slang
+# --- numbers and time ---
+一|いち|ichi|one|N5
+二|に|ni|two|N5
+三|さん|san|three|N5
+四|よん|yon|four|N5
+五|ご|go|five|N5
+六|ろく|roku|six|N5
+七|なな|nana|seven|N5
+八|はち|hachi|eight|N5
+九|きゅう|kyuu|nine|N5
+十|じゅう|juu|ten|N5
+百|ひゃく|hyaku|hundred|N5
+千|せん|sen|thousand|N5
+万|まん|man|ten thousand|N5
+今|いま|ima|now|N5
+今年|ことし|kotoshi|this year|N5
+来年|らいねん|rainen|next year|N5
+去年|きょねん|kyonen|last year|N5
+毎週|まいしゅう|maishuu|every week|N5
+毎月|まいつき|maitsuki|every month|N5
+週末|しゅうまつ|shuumatsu|weekend|N4
+午前|ごぜん|gozen|morning, a.m.|N5
+午後|ごご|gogo|afternoon, p.m.|N5
+春|はる|haru|spring|N4
+夏|なつ|natsu|summer|N4
+秋|あき|aki|autumn|N4
+冬|ふゆ|fuyu|winter|N4
+誕生日|たんじょうび|tanjoubi|birthday|N4
+休み|やすみ|yasumi|rest, holiday|N5
+予定|よてい|yotei|plan, schedule|N4
+締め切り|しめきり|shimekiri|deadline|N2
+# --- colors and directions ---
+赤|あか|aka|red|N5
+青|あお|ao|blue|N5
+白|しろ|shiro|white|N5
+黒|くろ|kuro|black|N5
+黄色|きいろ|kiiro|yellow|N5
+緑|みどり|midori|green|N4
+色|いろ|iro|color|N5
+上|うえ|ue|above, up|N5
+下|した|shita|below, down|N5
+右|みぎ|migi|right|N5
+左|ひだり|hidari|left|N5
+前|まえ|mae|front, before|N5
+後ろ|うしろ|ushiro|behind|N5
+中|なか|naka|inside|N5
+外|そと|soto|outside|N5
+北|きた|kita|north|N5
+南|みなみ|minami|south|N5
+東|ひがし|higashi|east|N5
+西|にし|nishi|west|N5
+近い|ちかい|chikai|near|N5
+遠い|とおい|tooi|far|N5
+隣|となり|tonari|next to, neighbor|N4
+# --- body ---
+目|め|me|eye|N5
+耳|みみ|mimi|ear|N5
+口|くち|kuchi|mouth|N5
+鼻|はな|hana|nose|N4
+手|て|te|hand|N5
+足|あし|ashi|foot, leg|N5
+頭|あたま|atama|head|N5
+顔|かお|kao|face|N5
+体|からだ|karada|body|N4
+髪|かみ|kami|hair|N4
+背中|せなか|senaka|back (of body)|N3
+お腹|おなか|onaka|stomach, belly|N4
+指|ゆび|yubi|finger|N4
+声|こえ|koe|voice|N4
+# --- people and family ---
+父|ちち|chichi|father (own)|N5
+母|はは|haha|mother (own)|N5
+兄|あに|ani|older brother (own)|N5
+姉|あね|ane|older sister (own)|N5
+弟|おとうと|otouto|younger brother|N5
+妹|いもうと|imouto|younger sister|N5
+子供|こども|kodomo|child|N5
+大人|おとな|otona|adult|N4
+男|おとこ|otoko|man|N5
+女|おんな|onna|woman|N5
+人|ひと|hito|person|N5
+彼|かれ|kare|he, boyfriend|N4
+彼女|かのじょ|kanojo|she, girlfriend|N4
+自分|じぶん|jibun|oneself|N4
+# --- food and drink ---
+ご飯|ごはん|gohan|cooked rice, meal|N5
+パン|パン|pan|bread|N5
+肉|にく|niku|meat|N5
+米|こめ|kome|uncooked rice|N4
+塩|しお|shio|salt|N4
+砂糖|さとう|satou|sugar|N4
+醤油|しょうゆ|shouyu|soy sauce|N3
+味噌|みそ|miso|miso|N3
+寿司|すし|sushi|sushi|N4
+刺身|さしみ|sashimi|sashimi|N3
+弁当|べんとう|bentou|boxed lunch|N4
+朝ご飯|あさごはん|asagohan|breakfast|N5
+昼ご飯|ひるごはん|hirugohan|lunch|N5
+晩ご飯|ばんごはん|bangohan|dinner|N5
+コーヒー|コーヒー|koohii|coffee|N5
+ジュース|ジュース|juusu|juice|N5
+ビール|ビール|biiru|beer|N5
+酒|さけ|sake|alcohol, sake|N4
+# --- animals and nature ---
+馬|うま|uma|horse|N4
+牛|うし|ushi|cow|N4
+豚|ぶた|buta|pig|N4
+虫|むし|mushi|insect, bug|N4
+熊|くま|kuma|bear|N3
+狐|きつね|kitsune|fox|N2
+兎|うさぎ|usagi|rabbit|N2
+星|ほし|hoshi|star|N4
+月|つき|tsuki|moon, month|N5
+太陽|たいよう|taiyou|sun|N4
+雲|くも|kumo|cloud|N4
+森|もり|mori|forest|N4
+林|はやし|hayashi|woods, grove|N3
+石|いし|ishi|stone|N4
+島|しま|shima|island|N4
+池|いけ|ike|pond|N4
+湖|みずうみ|mizuumi|lake|N3
+地震|じしん|jishin|earthquake|N4
+桜|さくら|sakura|cherry blossom|N3
+紅葉|もみじ|momiji|autumn leaves, maple|Nature
+夕焼け|ゆうやけ|yuuyake|sunset glow|Nature
+小春日和|こはるびより|koharu biyori|warm, calm late-autumn day|Nature
+木枯らし|こがらし|kogarashi|cold wind of early winter|Nature
+# --- places ---
+家|いえ|ie|house, home|N5
+部屋|へや|heya|room|N5
+窓|まど|mado|window|N4
+門|もん|mon|gate|N3
+階段|かいだん|kaidan|stairs|N4
+台所|だいどころ|daidokoro|kitchen|N4
+お風呂|おふろ|ofuro|bath|N5
+トイレ|トイレ|toire|toilet|N5
+銀行|ぎんこう|ginkou|bank|N5
+郵便局|ゆうびんきょく|yuubinkyoku|post office|N5
+公園|こうえん|kouen|park|N4
+神社|じんじゃ|jinja|Shinto shrine|N3
+お寺|おてら|otera|Buddhist temple|N4
+橋|はし|hashi|bridge|N4
+大学|だいがく|daigaku|university|N5
+教室|きょうしつ|kyoushitsu|classroom|N4
+会議|かいぎ|kaigi|meeting|N4
+# --- everyday objects ---
+傘|かさ|kasa|umbrella|N5
+鞄|かばん|kaban|bag|N4
+靴|くつ|kutsu|shoes|N5
+服|ふく|fuku|clothes|N5
+帽子|ぼうし|boushi|hat|N4
+眼鏡|めがね|megane|glasses|N4
+時計|とけい|tokei|clock, watch|N5
+鍵|かぎ|kagi|key|N4
+机|つくえ|tsukue|desk|N5
+椅子|いす|isu|chair|N5
+電話|でんわ|denwa|telephone|N5
+電気|でんき|denki|electricity, light|N5
+パソコン|パソコン|pasokon|personal computer|N4
+テレビ|テレビ|terebi|television|N5
+カメラ|カメラ|kamera|camera|N5
+手紙|てがみ|tegami|letter|N5
+切符|きっぷ|kippu|ticket|N5
+辞書|じしょ|jisho|dictionary|N5
+新聞|しんぶん|shinbun|newspaper|N5
+雑誌|ざっし|zasshi|magazine|N4
+地図|ちず|chizu|map|N4
+財布|さいふ|saifu|wallet|N4
+自転車|じてんしゃ|jitensha|bicycle|N5
+飛行機|ひこうき|hikouki|airplane|N5
+地下鉄|ちかてつ|chikatetsu|subway|N5
+画面|がめん|gamen|screen|N3
+携帯|けいたい|keitai|mobile phone|N3
+充電|じゅうでん|juuden|charging|N2
+通知|つうち|tsuuchi|notification|N2
+検索|けんさく|kensaku|search|N2
+# --- verbs ---
+言う|いう|iu|to say|N5
+会う|あう|au|to meet|N5
+立つ|たつ|tatsu|to stand|N5
+座る|すわる|suwaru|to sit|N5
+入る|はいる|hairu|to enter|N5
+出る|でる|deru|to go out, to leave|N5
+開ける|あける|akeru|to open|N5
+閉める|しめる|shimeru|to close|N5
+起きる|おきる|okiru|to wake up|N5
+寝る|ねる|neru|to sleep|N5
+着る|きる|kiru|to wear (on the body)|N5
+脱ぐ|ぬぐ|nugu|to take off (clothes)|N4
+洗う|あらう|arau|to wash|N4
+泳ぐ|およぐ|oyogu|to swim|N5
+歌う|うたう|utau|to sing|N5
+遊ぶ|あそぶ|asobu|to play|N5
+勉強|べんきょう|benkyou|study|N5
+休む|やすむ|yasumu|to rest|N5
+生まれる|うまれる|umareru|to be born|N4
+住む|すむ|sumu|to live (reside)|N5
+乗る|のる|noru|to ride|N5
+降りる|おりる|oriru|to get off|N5
+渡る|わたる|wataru|to cross|N4
+持つ|もつ|motsu|to hold, to have|N5
+取る|とる|toru|to take|N5
+送る|おくる|okuru|to send|N4
+貸す|かす|kasu|to lend|N5
+借りる|かりる|kariru|to borrow|N5
+返す|かえす|kaesu|to return (something)|N4
+探す|さがす|sagasu|to search for|N4
+見つける|みつける|mitsukeru|to find|N4
+選ぶ|えらぶ|erabu|to choose|N4
+決める|きめる|kimeru|to decide|N4
+答える|こたえる|kotaeru|to answer|N4
+質問|しつもん|shitsumon|question|N5
+習う|ならう|narau|to learn|N5
+変わる|かわる|kawaru|to change (intransitive)|N4
+続く|つづく|tsuzuku|to continue (intransitive)|N4
+続ける|つづける|tsuzukeru|to continue (transitive)|N4
+集める|あつめる|atsumeru|to collect|N4
+伝える|つたえる|tsutaeru|to convey|N3
+信じる|しんじる|shinjiru|to believe|N3
+比べる|くらべる|kuraberu|to compare|N3
+育てる|そだてる|sodateru|to raise, to nurture|N3
+守る|まもる|mamoru|to protect|N3
+諦める|あきらめる|akirameru|to give up|N3
+笑う|わらう|warau|to laugh|N4
+泣く|なく|naku|to cry|N4
+怒る|おこる|okoru|to get angry|N4
+驚く|おどろく|odoroku|to be surprised|N3
+感じる|かんじる|kanjiru|to feel|N3
+気をつける|きをつける|ki o tsukeru|to be careful|N4
+# --- adjectives ---
+多い|おおい|ooi|many|N5
+少ない|すくない|sukunai|few|N4
+重い|おもい|omoi|heavy|N4
+軽い|かるい|karui|light (weight)|N4
+明るい|あかるい|akarui|bright|N4
+暗い|くらい|kurai|dark|N4
+広い|ひろい|hiroi|spacious, wide|N4
+狭い|せまい|semai|narrow|N4
+深い|ふかい|fukai|deep|N4
+太い|ふとい|futoi|thick|N4
+細い|ほそい|hosoi|thin, slender|N4
+甘い|あまい|amai|sweet|N4
+辛い|からい|karai|spicy|N4
+苦い|にがい|nigai|bitter|N3
+面白い|おもしろい|omoshiroi|interesting, funny|N5
+つまらない|つまらない|tsumaranai|boring|N4
+可愛い|かわいい|kawaii|cute|N4
+優しい|やさしい|yasashii|kind, gentle|N4
+厳しい|きびしい|kibishii|strict, severe|N3
+正しい|ただしい|tadashii|correct|N4
+詳しい|くわしい|kuwashii|detailed, knowledgeable|N3
+珍しい|めずらしい|mezurashii|rare|N3
+恥ずかしい|はずかしい|hazukashii|embarrassing|N3
+懐かしい|なつかしい|natsukashii|nostalgic|N3
+素晴らしい|すばらしい|subarashii|wonderful|N3
+眠い|ねむい|nemui|sleepy|N4
+痛い|いたい|itai|painful|N5
+便利|べんり|benri|convenient|N4
+不便|ふべん|fuben|inconvenient|N4
+大変|たいへん|taihen|serious, tough|N4
+無理|むり|muri|impossible, unreasonable|N4
+丈夫|じょうぶ|joubu|sturdy, healthy|N3
+親切|しんせつ|shinsetsu|kind, kindness|N4
+上手|じょうず|jouzu|skillful|N5
+下手|へた|heta|unskilled|N5
+好き|すき|suki|liked, to like|N5
+嫌い|きらい|kirai|disliked, to dislike|N5
+大丈夫|だいじょうぶ|daijoubu|okay, all right|N4
+# --- abstract nouns ---
+意見|いけん|iken|opinion|N3
+理由|りゆう|riyuu|reason|N4
+問題|もんだい|mondai|problem|N4
+答え|こたえ|kotae|answer|N4
+意味|いみ|imi|meaning|N4
+言葉|ことば|kotoba|word, language|N4
+方法|ほうほう|houhou|method|N3
+関係|かんけい|kankei|relationship|N3
+社会|しゃかい|shakai|society|N3
+文化|ぶんか|bunka|culture|N3
+歴史|れきし|rekishi|history|N4
+経済|けいざい|keizai|economy|N3
+技術|ぎじゅつ|gijutsu|technology, skill|N3
+情報|じょうほう|jouhou|information|N3
+安全|あんぜん|anzen|safety|N3
+危険|きけん|kiken|danger|N3
+自然|しぜん|shizen|nature|N3
+環境|かんきょう|kankyou|environment|N3
+将来|しょうらい|shourai|future (of one's life)|N3
+目的|もくてき|mokuteki|purpose|N3
+結果|けっか|kekka|result|N3
+原因|げんいん|genin|cause|N3
+可能|かのう|kanou|possible|N3
+必要|ひつよう|hitsuyou|necessary|N4
+気持ち|きもち|kimochi|feeling|N4
+気分|きぶん|kibun|mood|N3
+# --- daily phrases ---
+お疲れ様|おつかれさま|otsukaresama|thanks for your hard work|Phrase
+いただきます|いただきます|itadakimasu|said before eating|Phrase
+ごちそうさま|ごちそうさま|gochisousama|said after eating|Phrase
+ただいま|ただいま|tadaima|I'm home|Phrase
+おかえり|おかえり|okaeri|welcome home|Phrase
+行ってきます|いってきます|ittekimasu|I'm off (leaving home)|Phrase
+行ってらっしゃい|いってらっしゃい|itterasshai|see you later, take care|Phrase
+おやすみ|おやすみ|oyasumi|good night|Phrase
+さようなら|さようなら|sayounara|goodbye|Phrase
+こんばんは|こんばんは|konbanwa|good evening|Phrase
+はじめまして|はじめまして|hajimemashite|nice to meet you|Phrase
+よろしくお願いします|よろしくおねがいします|yoroshiku onegaishimasu|please treat me well|Phrase
+失礼します|しつれいします|shitsureishimasu|excuse me, goodbye (polite)|Phrase
+頑張って|がんばって|ganbatte|do your best|Phrase
+# --- idioms and culture ---
+七転び八起き|ななころびやおき|nanakorobi yaoki|fall seven times, get up eight|Idiom
+継続は力なり|けいぞくはちからなり|keizoku wa chikara nari|persistence is power|Idiom
+猿も木から落ちる|さるもきからおちる|saru mo ki kara ochiru|even monkeys fall from trees|Idiom
+急がば回れ|いそがばまわれ|isogaba maware|more haste, less speed|Idiom
+花より団子|はなよりだんご|hana yori dango|dumplings over flowers|Idiom
+十人十色|じゅうにんといろ|juunin toiro|to each their own|Idiom
+以心伝心|いしんでんしん|ishin denshin|unspoken heart-to-heart understanding|Idiom
+温故知新|おんこちしん|onko chishin|learn new things from the past|Idiom
+初心|しょしん|shoshin|beginner's mind|Culture
+生き甲斐|いきがい|ikigai|reason for being|Culture
+物の哀れ|もののあわれ|mono no aware|the pathos of things|Culture
+侘寂|わびさび|wabi-sabi|beauty in imperfection|Culture
